@@ -4,6 +4,14 @@ A comprehensive data analysis project built around the Superstore
 sales dataset. It features a clean data pipeline, exploratory notebooks,
 interactive dashboards, and exportable visual reports.
 
+<div align="center">
+  <img
+    src="Superstore Sales Project -PowerBI/powerbi_snapshot.png"
+    alt="A comprehensive dashboard built around the Superstore sales dataset. "
+    width="100%"
+  />
+</div>
+
 ---
 
 ## Table of Contents
